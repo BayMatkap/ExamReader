@@ -1,0 +1,15 @@
+save_raw = false
+
+[recognition]
+provider = "mock"
+model = "fixture-v1"
+fixture = "generated/fixture.json"
+timeout_seconds = 10
+retries = 1
+
+[grading]
+provider = "mock"
+model = "fixture-v1"
+fixture = "generated/fixture.json"
+timeout_seconds = 10
+retries = 1

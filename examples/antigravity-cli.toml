@@ -1,0 +1,16 @@
+save_raw = false
+
+[recognition]
+provider = "antigravity-cli"
+model = "gemini-4-hydrogen"
+thought_level = "low"
+timeout_seconds = 90
+retries = 1
+
+[grading]
+provider = "openai-compatible"
+model = "deepseek-ai/deepseek-v4.1-flash-1214"
+endpoint = "https://api.deploy.com/api/v1"
+api_key_env = "DEPLOY_API_KEY"
+timeout_seconds = 60
+retries = 1

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "exam_id": "edebiyat10",
+  "questions": [
+    {
+      "question_id": "q1",
+      "prompt": "Türklerin tarihî süreçte Göktürk, Arap ve Latin alfabeleri gibi farklı alfabeler kullanmalarının nedenlerinden birini açıklayınız.",
+      "reference": "Türklerin farklı dinleri benimsemeleri veya farklı kültürlerle etkileşim kurmaları nedeniyle farklı alfabeler kullanmaları.",
+      "maximum": "50",
+      "criteria": [
+        {
+          "id": "answer",
+          "maximum": "50",
+          "description": "50 puan için Farklı alfabelerin kullanılmasının geçerli nedenlerinden en az birinin açıklanması. 0 puan için Geçerli bir neden belirtilmemesi, yanlış veya ilgisiz cevap verilmesi ya da cevabın boş bırakılması. Bu iki tanımdan hiçbirine açıkça uymayan yanıtı öğretmen incelemesine gönder."
+        }
+      ]
+    },
+    {
+      "question_id": "q2",
+      "prompt": "Ömer Seyfettin’in Gizli Mabed parçasında hangi millî ve manevi değer öne çıkmaktadır? Parçadan hareketle açıklayınız. Bağlam: Anlatıcı yanında bir misafirle sütannesinin evine gider, gece orada kalacaklarını söyler ve misafir odasına alınırlar.",
+      "reference": "Misafirperverlik. Anlatıcının misafirini evinde ağırlaması ve konaklamasını sağlaması.",
+      "maximum": "50",
+      "criteria": [
+        {
+          "id": "answer",
+          "maximum": "50",
+          "description": "50 puan için Misafirperverlik değerinin belirtilmesi ve metinden hareketle açıklanması. 0 puan için Yanlış bir değerin belirtilmesi, ilgisiz cevap verilmesi ya da cevabın boş bırakılması. Bu iki tanımdan hiçbirine açıkça uymayan yanıtı öğretmen incelemesine gönder."
+        }
+      ]
+    }
+  ]
+}

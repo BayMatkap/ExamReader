@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "exam_id": "fen-demo",
+  "pages": [
+    {
+      "id": "p1",
+      "width": 850,
+      "height": 1100
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompts": [
+        {
+          "id": "p1-text",
+          "page_id": "p1",
+          "rect": {
+            "x": 55,
+            "y": 175,
+            "width": 740,
+            "height": 80
+          }
+        }
+      ],
+      "answers": [
+        {
+          "id": "a1",
+          "page_id": "p1",
+          "rect": {
+            "x": 62,
+            "y": 263,
+            "width": 725,
+            "height": 218
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompts": [
+        {
+          "id": "p2-text",
+          "page_id": "p1",
+          "rect": {
+            "x": 55,
+            "y": 595,
+            "width": 740,
+            "height": 80
+          }
+        }
+      ],
+      "answers": [
+        {
+          "id": "a2",
+          "page_id": "p1",
+          "rect": {
+            "x": 62,
+            "y": 683,
+            "width": 725,
+            "height": 218
+          }
+        }
+      ]
+    }
+  ]
+}

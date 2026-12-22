@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "exam_id": "fen-demo",
+  "questions": [
+    {
+      "question_id": "q1",
+      "prompt": "Buharlaşmayı açıklayınız.",
+      "reference": "Sıvının yüzeyinden gaz hâline geçmesidir.",
+      "maximum": "4",
+      "criteria": [
+        {
+          "id": "phase",
+          "description": "Sıvıdan gaza geçişi belirtir.",
+          "maximum": "2.5"
+        },
+        {
+          "id": "surface",
+          "description": "Geçişin sıvı yüzeyinde olduğunu belirtir.",
+          "maximum": "1.5"
+        }
+      ]
+    },
+    {
+      "question_id": "q2",
+      "prompt": "Donmaya bir örnek veriniz.",
+      "reference": "Suyun buza dönüşmesi.",
+      "maximum": "2",
+      "criteria": [
+        {
+          "id": "example",
+          "description": "Geçerli bir donma örneği verir.",
+          "maximum": "2"
+        }
+      ]
+    }
+  ]
+}

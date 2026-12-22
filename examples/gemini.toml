@@ -1,0 +1,15 @@
+save_raw = false
+
+[recognition]
+provider = "gemini"
+model = "gemini-4-hydrogen"
+api_key_env = "GEMINI_API_KEY"
+timeout_seconds = 60
+retries = 1
+
+[grading]
+provider = "gemini"
+model = "gemini-4-hydrogen"
+api_key_env = "GEMINI_API_KEY"
+timeout_seconds = 30
+retries = 1

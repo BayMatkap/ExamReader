@@ -1,0 +1,16 @@
+save_raw = false
+
+[recognition]
+provider = "gemini"
+model = "gemini-3.5-flash-lite"
+api_key_env = "GEMINI_API_KEY"
+timeout_seconds = 60
+retries = 1
+
+[grading]
+provider = "openai-compatible"
+model = "deepseek-ai/deepseek-v4.1-flash-1214"
+endpoint = "https://api.deploy.com/api/v1"
+api_key_env = "DEPLOY_API_KEY"
+timeout_seconds = 60
+retries = 1

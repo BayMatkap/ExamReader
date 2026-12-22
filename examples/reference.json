@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "exam_id": "fen-demo",
+  "questions": {
+    "q1": {
+      "text": "Su buhar olur.",
+      "teacher_score": "2.5"
+    },
+    "q2": {
+      "text": "Buz",
+      "teacher_score": "2"
+    }
+  }
+}

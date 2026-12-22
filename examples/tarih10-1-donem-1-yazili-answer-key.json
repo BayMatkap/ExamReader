@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "exam_id": "tarih10-1-donem-1-yazili",
+  "questions": [
+    {
+      "question_id": "q1",
+      "prompt": "Dandanakan (1040) ve Pasinler (1048) savaşlarının Türk tarihi açısından sonuçlarını karşılaştırınız. Her savaş için bir sonuç yazınız.",
+      "reference": "Dandanakan zaferi, Gazneliler karşısında Büyük Selçuklu Devleti'nin kuruluşunu ve bağımsız siyasi güç olarak ortaya çıkmasını sağladı. Pasinler zaferi, Selçukluların Doğu Roma karşısındaki askerî etkinliğini artırdı ve Anadolu'ya yönelik Türk akınlarının önünü açtı. İlki devletleşme, ikincisi Doğu Roma'ya karşı ilerleme bakımından önemlidir.",
+      "maximum": "15.0",
+      "criteria": [
+        {
+          "id": "dandanakan",
+          "description": "Dandanakan için bağımsız devletin kurulması, Selçuklu siyasi hâkimiyetinin güçlenmesi veya Gazneliler karşısında Horasan hâkimiyetinin kazanılması gibi doğru bir sonuç verirse 7,5 puan. Siyasi kazanımı belirsiz bırakırsa en çok 4 puan. Yalnızca tarih veya savaşın adını yazarsa 0.",
+          "maximum": "7.5"
+        },
+        {
+          "id": "pasinler",
+          "description": "Pasinler için Doğu Roma'ya karşı askerî üstünlük sağlanması, Anadolu'ya dönük akınların güçlenmesi veya Doğu Roma ile ilişkilerde askerî/diplomatik bir dönüm noktası olması gibi doğru bir sonuç verirse 7,5 puan. Yalnızca Doğu Roma'nın yenildiğini belirtirse en çok 4 puan. Doğru iki sonuç ayrı ayrı verildiğinde ayrıca karşılaştırma cümlesi aranmaz.",
+          "maximum": "7.5"
+        }
+      ]
+    },
+    {
+      "question_id": "q2",
+      "prompt": "Malazgirt (1071) ile Miryokefalon (1176) zaferlerinin Anadolu'nun Türk yurdu hâline gelmesindeki farklı rollerini açıklayınız.",
+      "reference": "Malazgirt, Anadolu'nun içlerine ilerlemeyi ve Türk göçü ile yerleşmesini hızlandırdı. Miryokefalon, Doğu Roma'nın Anadolu'yu geri alma hedefini büyük ölçüde boşa çıkararak Türk hâkimiyetini ve yerleşimin kalıcılığını pekiştirdi.",
+      "maximum": "15.0",
+      "criteria": [
+        {
+          "id": "malazgirt",
+          "description": "Zaferi Anadolu'nun Türklere açılması, göç, yerleşim veya ilk Türk beyliklerinin oluşmasıyla ilişkilendirirse 7,5 puan. Yalnızca bir askerî başarı olarak tanımlarsa en çok 3 puan.",
+          "maximum": "7.5"
+        },
+        {
+          "id": "miryokefalon",
+          "description": "Doğu Roma'nın Anadolu'yu geri alma girişiminin başarısızlığını ya da Türk hâkimiyetinin kalıcılaşmasını açıklarsa 7,5 puan. Sadece üstünlüğün sürdüğünü söylerse en çok 4 puan.",
+          "maximum": "7.5"
+        }
+      ]
+    },
+    {
+      "question_id": "q3",
+      "prompt": "Malazgirt'te hareketli süvari ve bozkır taktikleri, Miryokefalon'da geçit çevresinde pusu kullanılmıştır. Bu yöntemlerin ortak amacını ve coğrafyanın savaş planına etkisini yorumlayınız.",
+      "reference": "İki yöntemin ortak amacı, Doğu Roma ordusunun düzenini bozup manevra imkânını azaltarak üstünlük sağlamaktı. Malazgirt'te görece açık ve geniş alan hareketli süvarinin dağılıp yeniden toplanmasını ve kanat manevralarını kolaylaştırdı. Miryokefalon'da dar ve engebeli geçit, Doğu Roma kuvvetlerinin yayılmasını zorlaştırdı ve pusuya uygun koşullar yarattı.",
+      "maximum": "14",
+      "criteria": [
+        {
+          "id": "ortak_amac",
+          "description": "Düşman düzenini bozma, manevrasını kısıtlama, şaşırtma ya da avantajlı koşullarda etkisiz bırakma gibi ortak bir amaç belirtirse 4 puan. Sadece 'kazanmak' derse en çok 1 puan.",
+          "maximum": "4"
+        },
+        {
+          "id": "acik_arazi",
+          "description": "Malazgirt'te açık alan ile süvari hareketliliği veya bir bozkır manevrası arasında neden-sonuç kurarsa 5 puan. Yalnızca araziyi ya da taktiği belirtirse en çok 2 puan.",
+          "maximum": "5"
+        },
+        {
+          "id": "dar_gecit",
+          "description": "Miryokefalon'da dar/engebeli geçidin Doğu Roma ordusunun hareketini sınırlayarak pusuya elverdiğini açıklarsa 5 puan. Geçit veya pusuyu anıp bağlantı kurmazsa en çok 2 puan.",
+          "maximum": "5"
+        }
+      ]
+    },
+    {
+      "question_id": "q4",
+      "prompt": "İslamiyet sonrası Türk devlet teşkilatında bir süreklilik ve bir değişim örneğini açıklayınız. Hükümdarlık gelenekleri ve divan teşkilatından yararlanınız.",
+      "reference": "Süreklilik örneği olarak, hükümdarın yönetme yetkisinin ilahî bir kaynağa dayandırılması ve hanedan içinde görülmesi geleneği sürdü. Değişim örneği olarak, divanlar ve vezirlik daha belirgin hâle geldi. Maliye, ordu ve yazışma gibi işler uzmanlaşmış kurumlar aracılığıyla yürütüldü.",
+      "maximum": "14",
+      "criteria": [
+        {
+          "id": "sureklilik",
+          "description": "Kut anlayışının veya ilahî meşruiyet fikrinin sürmesi, yönetimin hanedan merkezli kalması gibi geçerli bir sürekliliği İslamiyet öncesi ve sonrasıyla ilişkilendirirse 7 puan. Yalnızca kavramı yazarsa en çok 3 puan.",
+          "maximum": "7"
+        },
+        {
+          "id": "degisim",
+          "description": "Divan teşkilatının kurumsallaşması, vezirliğin gelişmesi veya yönetim işlerinin ayrı divanlara dağıtılması gibi somut bir değişimi işleviyle açıklarsa 7 puan. Yalnızca kurum adı verirse en çok 3 puan. 'Türklerde yönetim kurulları ilk kez İslamiyet sonrasında ortaya çıktı' ifadesini doğru sayma.",
+          "maximum": "7"
+        }
+      ]
+    },
+    {
+      "question_id": "q5",
+      "prompt": "Büyük Selçuklu ikta sisteminin ordu teşkilatına ve devletin mali yapısına sağladığı birer katkıyı yazınız.",
+      "reference": "İkta gelirleriyle atlı asker yetiştirilip donatıldı ve gerektiğinde orduya katılmaları sağlandı. Askerlerin geçim ve donatım giderleri tahsis edilen yerel vergi gelirlerinden karşılandığı için merkez hazinesinin doğrudan harcama yükü azaldı.",
+      "maximum": "14",
+      "criteria": [
+        {
+          "id": "ordu",
+          "description": "İkta gelirinin asker yetiştirme, donatma veya sefer için hazır kuvvet sağlama işlevini belirtirse 7 puan. Yalnızca ordunun güçlendiğini söylerse en çok 3 puan.",
+          "maximum": "7"
+        },
+        {
+          "id": "maliye",
+          "description": "Vergi gelirlerinin hizmet karşılığı tahsisiyle maaş/asker giderlerinin merkez bütçesine yükünün azalmasını veya vergi toplama ve üretimin sürekliliğine katkısını doğru açıklarsa 7 puan. Sadece 'ekonomiye katkı sağladı' derse en çok 2 puan.",
+          "maximum": "7"
+        }
+      ]
+    },
+    {
+      "question_id": "q6",
+      "prompt": "Türkistan ve Anadolu örneklerinden hareketle, coğrafi koşullar ve yerleşme biçimi ile ekonomik faaliyetler arasındaki ilişkiyi iki örnekle açıklayınız.",
+      "reference": "Türkistan'ın bozkırlarında geniş otlaklar ve mevsimlik hareket, konargöçer topluluklarda koyun ve at yetiştiriciliğini destekledi. Anadolu'da verimli ve suya erişilebilen ovalarda yerleşik yaşam ve tarım gelişti. Ticaret yolları üzerindeki yerleşmelerde pazar ve zanaatın gelişmesi de ikinci örnek olarak kabul edilebilir.",
+      "maximum": "14",
+      "criteria": [
+        {
+          "id": "turkistan",
+          "description": "Türkistan'daki otlaklar, iklim veya mevsimlik hareket ile konargöçer hayvancılık arasında açıklanmış bir ilişkiye 7 puan. Sadece faaliyet veya yerleşim biçimini adlandırırsa en çok 3 puan.",
+          "maximum": "7"
+        },
+        {
+          "id": "anadolu",
+          "description": "Anadolu'da verimli/sulanabilir alan ile yerleşik tarım veya ticaret güzergâhı/şehirleşme ile ticaret ya da zanaat arasında açıklanmış bir ilişkiye 7 puan. Sadece faaliyet adı verirse en çok 3 puan.",
+          "maximum": "7"
+        }
+      ]
+    },
+    {
+      "question_id": "q7",
+      "prompt": "Çarşı, pazar, han ve kervansarayların gelişmesinin Anadolu'da şehirleşme ve toplumsal yaşam üzerindeki iki etkisini gerekçeleriyle yazınız.",
+      "reference": "Ticaret ve zanaat yeni iş olanakları yarattı. Tüccar, zanaatkâr ve iş arayanların bu merkezlere yerleşmesi nüfusu ve mahalleleri büyüttü. Pazarlar ve konaklama yerleri farklı bölgelerden insanları bir araya getirerek bilgi, ürün ve kültür alışverişini artırdı. Mesleki dayanışma ve iş bölümü de gerekçelendirilirse kabul edilir.",
+      "maximum": "14",
+      "criteria": [
+        {
+          "id": "sehirlesme",
+          "description": "Şehir nüfusunun, mahallelerin veya kentsel hizmetlerin büyümesi gibi bir sonucu ticaret, ulaşım ya da yeni iş olanaklarıyla ilişkilendirirse 7 puan. Gerekçesiz doğru sonuç en çok 3 puan.",
+          "maximum": "7"
+        },
+        {
+          "id": "toplumsal_yasam",
+          "description": "Kültürel etkileşim, mesleki dayanışma, iş bölümü veya toplumsal çeşitlilik gibi önceki etkiden ayrı bir sonucu çarşı, han veya ticaretin işleyişiyle gerekçelendirirse 7 puan. Gerekçesiz doğru sonuç en çok 3 puan. Aynı etki iki kez puanlanmaz.",
+          "maximum": "7"
+        }
+      ]
+    }
+  ]
+}
